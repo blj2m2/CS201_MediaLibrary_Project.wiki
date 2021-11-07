@@ -1,0 +1,1 @@
+Implement inheritance and polymorphism through base and derived classes. Implement classes and class functions including constructors, accessors, mutators. Read data from a file (.csv)and utilize try/except to error check. Pointer used to create a vector of parent and child objects.  Create functions to print a menu and search object data for provided search results. 
